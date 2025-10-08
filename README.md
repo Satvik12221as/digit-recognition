@@ -31,7 +31,7 @@ OpenCV
 ## Installation & Setup
 
 1️⃣ Clone or Download the Repository
-git clone ``` https://github.com/yourusername/digit-recognition.git ```
+``` git clone https://github.com/yourusername/digit-recognition.git ```
 ``` cd digit-recognition ```
 
 2️⃣ Install Required Dependencies
