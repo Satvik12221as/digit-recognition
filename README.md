@@ -31,11 +31,11 @@ OpenCV
 ## Installation & Setup
 
 1️⃣ Clone or Download the Repository
-git clone https://github.com/yourusername/digit-recognition.git
-\n cd digit-recognition
+git clone ''' https://github.com/yourusername/digit-recognition.git
+ cd digit-recognition '''
 
 2️⃣ Install Required Dependencies
-pip install tensorflow numpy matplotlib opencv-python
+''' pip install tensorflow numpy matplotlib opencv-python '''
 
 3️⃣ Run the Project
-python digit_recognition_with_prediction.py
+''' python main.ipynb '''
