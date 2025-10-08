@@ -32,7 +32,7 @@ OpenCV
 
 1️⃣ Clone or Download the Repository
 git clone https://github.com/yourusername/digit-recognition.git
-cd digit-recognition
+\n cd digit-recognition
 
 2️⃣ Install Required Dependencies
 pip install tensorflow numpy matplotlib opencv-python
